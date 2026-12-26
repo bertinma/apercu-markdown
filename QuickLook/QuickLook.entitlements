@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.app-sandbox</key><true/>
+	<!-- Exigé par la WKWebView dans une extension isolée. La page interdit tout chargement externe. -->
+	<key>com.apple.security.network.client</key><true/>
+	<!-- Pour les images citées par le document ; seul le code de Core/PreviewSchemeHandler lit. -->
+	<key>com.apple.security.temporary-exception.files.absolute-path.read-only</key>
+	<array><string>/</string></array>
+</dict>
+</plist>

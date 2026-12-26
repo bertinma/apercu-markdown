@@ -1,0 +1,5 @@
+.DS_Store
+.build/
+
+# Bibliothèques téléchargées par scripts/vendor.sh
+Resources/vendor/
