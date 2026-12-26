@@ -4,6 +4,11 @@ Press Space on a `.md` file in Finder to see it formatted: headings, lists, chec
 
 It is a Quick Look extension that you build and sign on your own Mac. No Xcode, no developer account.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/preview-dark.png">
+  <img src="screenshots/preview-light.png" alt="A Markdown file rendered in Quick Look: heading, checklist, table, highlighted Swift code, a formula and a diagram" width="868">
+</picture>
+
 ## Requirements
 
 - macOS 14 or later, on Apple Silicon or Intel.
